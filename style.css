@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Azeret Mono", monospace;
+  font-optical-sizing: auto;
+}
+/* Shared Styles */
+.btn-primary {
+  padding: 17px 24px;
+  background: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+.btn-secondary {
+  padding: 17px 24px;
+  background: #0d1321;
+  color: white;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+/* Header Related Styles */
+
+/* Navbar Section*/
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 40px auto;
+}
+/* Banner Section */
+.banner {
+  background: url("./assets/Hero-bg.png");
+  /* background-position: center; */
+  /* background-repeat: no-repeat; */
+  /* background-size: cover; */
+}
+.banner-content {
+  text-align: center;
+  margin: 0 auto;
+}
+.banner-content img {
+  margin: 30px 0;
+}
+.banner-text {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.banner-content h1 {
+  font-size: 3rem;
+  line-height: 68px;
+  margin-bottom: 24px;
+}
+.banner-content p {
+  font-size: 1rem;
+  line-height: 26px;
+  opacity: 70%;
+  margin-bottom: 30px;
+}
+.banner-content button {
+  margin-bottom: 50px;
+}
+/* Web Development */
+.web-content {
+  text-align: center;
+  padding-top: 100px;
+  margin-bottom: 50px;
+}
+.web-single-card {
+  display: flex;
+  justify-content: center;
+}
